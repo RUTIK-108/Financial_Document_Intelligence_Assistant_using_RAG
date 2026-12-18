@@ -1,0 +1,29 @@
+# --- LangChain building blocks (loading, splitting, vector store wrapper) ---
+langchain-core>=0.3
+langchain-community>=0.3
+langchain-text-splitters>=0.3
+langchain-huggingface>=0.1
+
+# --- Embeddings + vector search ---
+sentence-transformers>=3.0
+faiss-cpu>=1.8
+
+# --- Keyword search (BM25) ---
+rank-bm25>=0.2.2
+numpy>=1.26
+
+# --- PDF parsing ---
+pypdf>=4.0
+pymupdf>=1.24          # detect + render image-heavy pages for vision reading
+
+# --- LLM (Google Gemini) ---
+google-genai>=1.0
+
+# --- UI / config ---
+streamlit>=1.40
+python-dotenv>=1.0
+pandas>=2.0
+
+# --- Sample data + tests ---
+fpdf2>=2.7
+pytest>=8.0
